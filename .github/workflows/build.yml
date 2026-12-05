@@ -12,6 +12,6 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.24.0'
-      - run: flutter create --platforms=android .
+      - run: flutter create --platforms=android --project-name sonoriav7 .
       - run: flutter pub get
       - run: flutter build apk --release
